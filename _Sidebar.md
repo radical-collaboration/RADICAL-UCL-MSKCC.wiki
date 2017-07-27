@@ -1,3 +1,1 @@
 Meetings
-Rutgers
-UCL

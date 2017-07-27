@@ -12,4 +12,4 @@
 * NAMD Kernel_Plugin on Blue Waters [1](https://github.com/radical-collaboration/GB-SC18/issues/1) --> Stampede but relates to Blue Waters as well 
 
 
-# Resouces
+# Resources

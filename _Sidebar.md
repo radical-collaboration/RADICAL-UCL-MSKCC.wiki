@@ -1,12 +1,11 @@
-[Meetings](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Meetings)
+Welcome to RADICAL-UCL wiki. 
 
-Project's partners meet every other week on teleconference call. 
+Activities:
+* [[UCL|UCL Activity]]
+* [[Rutgers|Rutgers Activity]]
 
-Participants:
-* UCL 
-* Rutgers
+Papers:
+* CAFCW-2017 workshop
 
-Time and location:
-* Tuesday 10am--11pm E
-* http://bit.ly/radical-collab
-
+Resources:
+* [HT-BAC Scripts](https://github.com/radical-collaboration/GB-SC18/tree/master/scripts)

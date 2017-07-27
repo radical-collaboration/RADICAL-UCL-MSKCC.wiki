@@ -1,5 +1,7 @@
 # Status
 
+* Will get HT-BAC working on Blue Waters and do a performance analysis and scaling study
+* Workshop Paper partition: section 4-7 (Rutgers) 
 
 # Working on
 

@@ -7,11 +7,10 @@
 
 * Testing EnTK on Blue Waters
 * Testing HT-BAC scripts on Blue Waters
+* Test RCT on Blue Waters [15](https://github.com/radical-collaboration/GB-SC18/issues/15) 
 
 # Issues
 
-* Test RCT on Blue Waters [15](https://github.com/radical-collaboration/GB-SC18/issues/15) 
-* NAMD Kernel_Plugin on Blue Waters [1](https://github.com/radical-collaboration/GB-SC18/issues/1) --> Stampede but relates to Blue Waters as well 
-
+* NAMD Kernel_Plugin on Blue Waters 
 
 # Resources

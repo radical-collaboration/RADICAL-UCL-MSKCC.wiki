@@ -10,7 +10,7 @@
 **Discussion Items**:
 
 * Demo EnTK V-0.6 date (TBD) 
-* Paper 
+* SC Workshop  CAFCW-2017 [Google Doc](https://docs.google.com/document/d/1_0k7I2H3aTxdaR-KZmTW6QAocpV4X6cUt0R6SBd8E3w/edit)
 * Design of Experiments
 
 **Activity Reports**:
@@ -21,4 +21,3 @@
 **AOB**: 
 
 **Minutes**:
-

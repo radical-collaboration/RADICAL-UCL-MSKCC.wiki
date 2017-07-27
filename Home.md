@@ -5,7 +5,7 @@ Activities:
 * [[Rutgers|Rutgers Activity]]
 
 Papers:
-* SC Workshop CAFCW-2017 [Docs](https://docs.google.com/document/d/1_0k7I2H3aTxdaR-KZmTW6QAocpV4X6cUt0R6SBd8E3w/edit)
+* SC Workshop CAFCW-2017 deadline August 12 [Docs](https://docs.google.com/document/d/1_0k7I2H3aTxdaR-KZmTW6QAocpV4X6cUt0R6SBd8E3w/edit)
 
 Resources:
 * [HT-BAC Scripts](https://github.com/radical-collaboration/GB-SC18/tree/master/scripts)

@@ -11,4 +11,3 @@ Time and location:
 ## Minutes and agendas
 
 * [[Call 18-Jul-2017|Call-18-Jul-2017]]
-[July 18](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Meeting-July-18th)

@@ -8,4 +8,4 @@ Papers:
 * CAFCW-2017 workshop
 
 Resources:
-* [HT-BAC Scripts](https://github.com/radical-collaboration/GB-SC18/tree/master/scripts):
+* [HT-BAC Scripts](https://github.com/radical-collaboration/GB-SC18/tree/master/scripts)

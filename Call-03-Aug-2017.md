@@ -20,3 +20,7 @@ Rutgers
 AOB:
 
 Minutes:
+
+* Adaptivity for the future, will execute EnTK 0.6 with HT-BAC, if issues arise, we fall back on EnTK 0.4
+* Running null kernel with strong scaling experiments (minimum scale we need to reach is defined by the full workload by David Wright)
+* Next meeting: TBD (Depending on Peter's schedule) next week or revert to biweekly meeting (week of 15th of August) 

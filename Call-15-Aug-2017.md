@@ -2,7 +2,7 @@ Actions Review
 
 Discussion Items:
 
-* Adaptive EnTK (V0.6) updates (will execute EnTK 0.6 with HT-BAC, if issues arise, we fall back on EnTK 0.4) 
+* Adaptive EnTK (V0.6) updates: will execute EnTK 0.6 with HT-BAC, if issues arise, we fall back on EnTK 0.4
 * Status: Update on Stefan's workload running on Blue Waters 
 * Design/Status of Experiments: weak scaling experiments of null workload, HT-BAC running on Blue Waters
 * Writing Assignments: SC Workshop CAFCW-2017: [https://github.com/radical-collaboration/HT-BAC_SC17_paper](https://github.com/radical-collaboration/HT-BAC_SC17_paper)

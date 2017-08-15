@@ -11,6 +11,7 @@ Discussion Items:
 * Blue Waters Getting ready for production phase (Sep 01)
 * [GECAT](http://www.ncsa.illinois.edu/news/story/gecat_project_announces_two_new_funding_opportunities)
 
+Participants:
 
 UCL
 Rutgers

@@ -13,8 +13,7 @@ Discussion Items:
 
 Participants:
 
-UCL
-Rutgers
+UCL, Rutgers
 
 AOB:
 

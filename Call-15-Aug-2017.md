@@ -21,3 +21,7 @@ AOB:
 DONM: 22 August 10:00 am E (=15:00 BST)
 
 Minutes:
+
+*Ironing out HT-BAC issues with Stefan's payload specifically equilibration step stage_5 (see tickets) 
+*Null workload on both EnTK-0.4 and EnTK-0.6 plots provided by EOB August 15th
+*production phase: Sep 1st, need to decide which RCT stack is necessary for production runs--production will require new users, higher time-steps in accordance with Stefan's workload

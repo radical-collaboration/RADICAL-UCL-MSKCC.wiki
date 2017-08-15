@@ -6,8 +6,8 @@ Discussion Items:
 * Status: Update on Stefan's workload running on Blue Waters 
 * Design/Status of Experiments: weak scaling experiments of null workload, HT-BAC running on Blue Waters
 * Writing Assignments: SC Workshop CAFCW-2017: 
-** [https://github.com/radical-collaboration/HT-BAC_SC17_paper](https://github.com/radical-collaboration/HT-BAC_SC17_paper)
-** [GoogleDoc](https://docs.google.com/document/d/1_0k7I2H3aTxdaR-KZmTW6QAocpV4X6cUt0R6SBd8E3w/edit)
+**  [https://github.com/radical-collaboration/HT-BAC_SC17_paper](https://github.com/radical-collaboration/HT-BAC_SC17_paper)
+**  [GoogleDoc](https://docs.google.com/document/d/1_0k7I2H3aTxdaR-KZmTW6QAocpV4X6cUt0R6SBd8E3w/edit)
 * Blue Waters Getting ready for production phase (Sep 01)
 * [GECAT](http://www.ncsa.illinois.edu/news/story/gecat_project_announces_two_new_funding_opportunities)
 

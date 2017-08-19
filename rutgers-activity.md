@@ -5,12 +5,10 @@
 
 # Working on
 
-* Testing HT-BAC-SMACS scripts on Blue Waters-EnTK-0.5 (with adaptivity) Deploy HT-BAC on BW [1](https://github.com/radical-collaboration/RADICAL-UCL/issues/1)
+* Testing HT-BAC-SMACS scripts on Blue Waters-EnTK-0.5 Deploy HT-BAC on BW [1](https://github.com/radical-collaboration/RADICAL-UCL/issues/1)
 * Testing HT-BAC-SMACS scripts on EnTK-0.6 (static HT-BAC)
 * Determine which version of EnTK, and test HT-BAC and do performance analysis 
 
-# Issues
-
-* Stage_5 equilibration hold-up due to system/node mismatch [2](https://github.com/radical-collaboration/RADICAL-UCL/issues/6)
+Experiments [spreadsheet](https://docs.google.com/spreadsheets/d/1IOTp5IjNZP5Fj8FR0mpvWYgHE7O39RanI96WvVOYNec/edit#gid=0)
 
 # Resources

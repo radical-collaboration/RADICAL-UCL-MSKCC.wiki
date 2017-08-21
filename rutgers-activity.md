@@ -7,8 +7,8 @@
 
 # Working on
 
-* Testing HT-BAC-SMACS scripts on Blue Waters-EnTK-0.5 Deploy HT-BAC on BW [1](https://github.com/radical-collaboration/RADICAL-UCL/issues/1)
-* Testing HT-BAC-SMACS scripts on EnTK-0.6 (static HT-BAC)
+* Testing HT-BAC-SMACS scripts on Blue Waters with EnTK-0.4 and EnTK-0.6 (static HT-BAC)
+* Testing null-workload for EnTK-0.6
 * Determine which version of EnTK, and test HT-BAC and do performance analysis 
 
 Experiments [spreadsheet](https://docs.google.com/spreadsheets/d/1IOTp5IjNZP5Fj8FR0mpvWYgHE7O39RanI96WvVOYNec/edit#gid=0)

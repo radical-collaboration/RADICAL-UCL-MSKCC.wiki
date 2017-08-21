@@ -1,6 +1,6 @@
 # Status
 
-* EnTK-0.6 status: RP failure with BW (possibly need to roll back to 0.1 release) [1416](https://github.com/radical-cybertools/radical.pilot/issues/1416) [1415](https://github.com/radical-cybertools/radical.pilot/issues/1415)
+* EnTK-0.6 status: RP failure with BW (possibly need to roll back to RC1) [1416](https://github.com/radical-cybertools/radical.pilot/issues/1416) [1415](https://github.com/radical-cybertools/radical.pilot/issues/1415)
 * Workshop Paper partition: section 4-7 (Rutgers) 
 * MD workload (NAMD) using EnTK-0.4 in progress for performance analysis (frequent dead pilots and higher queues)
  

@@ -6,6 +6,7 @@ Discussion Items:
 * Discuss EnTK overhead plot for (NAMD) MD-workload (EnTK-0.47-RP-0.42) 
 * Discuss EnTK overhead plot for null-workload (EnTK-0.6-RP-0.46 RC2) 
 * Discuss proceedings of experiments i.e. focussing on EnTK-0.4 or EnTK-0.6
+* [Experiments](https://docs.google.com/spreadsheets/d/1IOTp5IjNZP5Fj8FR0mpvWYgHE7O39RanI96WvVOYNec/edit?usp=sharing)
 
 * Writing Assignments: SC Workshop CAFCW-2017: 
 * *  [https://github.com/radical-collaboration/HT-BAC_SC17_paper](https://github.com/radical-collaboration/HT-BAC_SC17_paper)

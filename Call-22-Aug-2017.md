@@ -2,8 +2,8 @@ Actions [[Review|https://github.com/radical-collaboration/RADICAL-UCL/issues]]
 
 Discussion Items:
 
-* Discuss EnTK overhead plot for null-workload (EnTK-0.47-RP-0.42) 
-* Discuss EnTK overhead plot for (NAMD) MD-workload (EnTK-0.47-RP-0.42) 
+* Discuss EnTK overhead plot for null-workload (EnTK-0.47-RP-0.42) [plot](https://github.com/radical-collaboration/RADICAL-UCL/blob/master/CAFCW-2017/weak_scaling_null_workload_bw.pdf)
+* Discuss EnTK overhead plot for (NAMD) MD-workload (EnTK-0.47-RP-0.42) [plot](https://github.com/radical-collaboration/RADICAL-UCL/blob/master/CAFCW-2017/weak_scaling_null_workload_bw.pdf)
 * Discuss EnTK overhead plot for null-workload (EnTK-0.6-RP-0.46 RC2) 
 * Discuss proceedings of experiments i.e. focussing on EnTK-0.4 or EnTK-0.6
 * [Experiments](https://docs.google.com/spreadsheets/d/1IOTp5IjNZP5Fj8FR0mpvWYgHE7O39RanI96WvVOYNec/edit?usp=sharing)

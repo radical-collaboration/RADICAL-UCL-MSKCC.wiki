@@ -1,15 +1,8 @@
 # Status
 
-* EnTK-0.6 status: RP failure with BW (possibly need to roll back to RC1) [1416](https://github.com/radical-cybertools/radical.pilot/issues/1416) [1415](https://github.com/radical-cybertools/radical.pilot/issues/1415)
-* Workshop Paper partition: section 4-7 (Rutgers) 
-* MD workload (NAMD) using EnTK-0.4 in progress for performance analysis (frequent dead pilots and higher queues)
+* EnTK-0.6 get more scale and more experiments ready for resubmission 
  
-
 # Working on
-
-* Testing HT-BAC-SMACS scripts on Blue Waters with EnTK-0.4 and EnTK-0.6 (static HT-BAC)
-* Testing null-workload for EnTK-0.6
-* Determine which version of EnTK, and test HT-BAC and do performance analysis 
 
 Experiments [spreadsheet](https://docs.google.com/spreadsheets/d/1IOTp5IjNZP5Fj8FR0mpvWYgHE7O39RanI96WvVOYNec/edit#gid=0)
 

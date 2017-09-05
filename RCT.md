@@ -8,7 +8,7 @@
 * `pip install radical.ensemblemd`
 * `git clone https://github.com/radical-collaboration/GB-SC18.git`
 * `cd scripts`
-* `python bac_ensembletk_runner.py <2j6m-a698g> <replicas> <cores> 
+* `python bac_ensembletk_runner.py <2j6m-a698g> <replicas> <cores>` 
 
 ## Instructions for RCT Stack using EnTK-0.6 (Testing for HT-BAC Production) 
 

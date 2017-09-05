@@ -5,7 +5,7 @@ Participants:
 * Rutgers
 
 Time and location:
-* Tuesday 10:30 am--11pm E 3:30-4 p.m. UK 
+* Biweekly: Tuesday 10:30 am--11pm E 3:30-4 p.m. UK 
 * http://bit.ly/radical-collab
 
 ## Minutes and agendas

@@ -13,6 +13,6 @@ UCL, Rutgers
 
 AOB:
 
-DONM: 05 August 10:30 am E (=15:30 BST)
+DONM: 05 Sep 10:30 am E (=15:30 BST)
 
 Minutes:

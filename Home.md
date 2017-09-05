@@ -1,6 +1,6 @@
 Welcome to RADICAL-UCL wiki. 
 
-RCT Stack
+Instructions for installing [RCT Stack](https://github.com/radical-collaboration/RADICAL-UCL/wiki/RCT-Production-Stack)
 
 Activities:
 * [[UCL|UCL Activity]]

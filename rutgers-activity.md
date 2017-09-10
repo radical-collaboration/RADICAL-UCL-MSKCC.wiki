@@ -1,6 +1,6 @@
 # Status
 
-* EnTK-0.6 get more scale and more experiments ready for resubmission 
+* EnTK-0.6 Vivek/Jumana to run first trial of experiments: 8,16,32,64,128,256 pipelines
  
 # Working on
 

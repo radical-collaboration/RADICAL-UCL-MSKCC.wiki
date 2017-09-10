@@ -20,7 +20,7 @@ AOB:
 * Globus transfer -- upload data prior to running the job
 * Queue times on BW: size of job impacts ranking 
 * GPUs: testing NAMD directly on BW and with EnTK
-* XTMOD: to get a sense of the queue times and size of the job (Ming/Vivek) for next week's meeting
+* XDMoD: to get a sense of the queue times and size of the job (Ming/Vivek) for next week's meeting
 
 DONM: 12 Sep 10:00 am E (=15:00 BST) -- Vivek, Dave, Stefan, Jumana, Ming 
 

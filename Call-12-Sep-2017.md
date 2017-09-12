@@ -1,6 +1,3 @@
-Actions [[Review|https://github.com/radical-collaboration/RADICAL-UCL/issues]]
-DONM: 12 Sep 10:00 am E (=15:00 BST) -- Vivek, Dave, Stefan, Jumana, Ming 
-
 Discussion Items:
 
 * Running HTBAC in updated EnTK (Version 0.6) 
@@ -21,3 +18,4 @@ AOB:
 * XDMoD Discussion: UCL colleague has a single job requiring 5000 cores with high queue times. Historic data (past year) from XDMoD http://xdmod.ncsa.illinois.edu/#tg_usage:statistic_Jobs_jobsize_avg_waitduration_hours If issue persists, aggregate data to make a case to BW. 
 * High queue times to be addressed by RADICAL-Pilot in terms of ssh tunnels failing > 24 hours  
 * GPU integration with NAMD first priority, then NAMD-OpenMPI second priority 
+* Stefan/Dave to write TIES protocol with EnTK (either version is fine)

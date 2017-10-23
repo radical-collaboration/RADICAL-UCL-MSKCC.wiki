@@ -1,6 +1,6 @@
 # Status
 
-* EnTK-0.6 Vivek/Jumana to run first trial of experiments: 8,16,32,64,128,256 pipelines
+* EnTK-0.6 Vivek/Jumana to run ESMACS with "pipeline of ensembles" and RP GPU stack
  
 # Working on
 

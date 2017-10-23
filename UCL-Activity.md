@@ -1,7 +1,5 @@
 # Status
 
- * Dave/Stefan to validate ESMAC using HT-BAC on ARCHER and determine the physical systems 
- * Workshop Paper breakdown: Methods/Background roughly section 1-3
 
 # Working on
 

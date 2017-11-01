@@ -1,6 +1,6 @@
 # Status
 
-* [RP Profiler Ticket](https://github.com/radical-cybertools/radical.pilot/issues/1477#issuecomment-340906956) 
+* [RP Profiler Ticket](https://github.com/radical-cybertools/radical.pilot/issues/1483) 
 * [Aprun Ticket](https://github.com/radical-cybertools/radical.pilot/issues/1477)
 
  

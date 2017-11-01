@@ -9,6 +9,6 @@
 * Weak scaling for ESMACS (from SC workshop paper) 
 * Scalability of null workload on TIES
 * Development/experiments using HTBAC framework 
-* Performance of NAMD on BW
+* [Performance of NAMD on BW](https://github.com/radical-experiments/htbac-experiments/blob/master/namd_performance/namd_performance_bw_values.png)
 
 # Resources

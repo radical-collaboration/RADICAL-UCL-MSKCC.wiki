@@ -1,5 +1,6 @@
 # Status
 
+* [Analytics Ticket](https://github.com/radical-cybertools/radical.analytics/issues/55)
 * [RP Profiler Ticket](https://github.com/radical-cybertools/radical.pilot/issues/1483) 
 * [Aprun Ticket](https://github.com/radical-cybertools/radical.pilot/issues/1477)
 

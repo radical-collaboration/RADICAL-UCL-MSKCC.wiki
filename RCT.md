@@ -11,7 +11,7 @@
 * `git clone https://github.com/radical-collaboration/GB-SC18.git`
 * `cd GB-SC18/scripts`
 * `set the task.cores = multiple of 32`
-* `python <script>` 
+* `see below before running python <script>` 
 
 ## Instructions for RCT Stack using EnTK-0.6 GPU stack: use only for non-MPI/GPU MD engine
 ### For sample script using gpu stack refer to [ESMACS GPU protocol](https://github.com/radical-collaboration/GB-SC18/blob/master/scripts/esmacs/current/scripts/bac_runner_entk_gpuBranch.py)
@@ -26,4 +26,16 @@
 * `git clone https://github.com/radical-collaboration/GB-SC18.git`
 * `cd GB-SC18/scripts`
 * `set the number of processes and number of threads accordingly`
-* `python <script>` 
+* `see below before running: python <script>` 
+
+## Before running set the following variables:
+```
+export RADICAL_PILOT_DBURL= URL
+export SAGA_PTY_SSH_TIMEOUT=2000
+export RADICAL_PILOT_PROFILE=True
+export RADICAL_ENMD_PROFILE=True
+export RADICAL_ENMD_PROFILING=1
+export RP_ENABLE_OLD_DEFINES=True
+export PATH=/usr/sbin:$PATH
+myproxy-logon -l <user> -s tfca.ncsa.illinois.edu
+```

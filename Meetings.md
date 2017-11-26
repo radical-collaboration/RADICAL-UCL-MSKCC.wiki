@@ -10,6 +10,7 @@ Time and location:
 
 ## Minutes and agendas
 
+* [Call-28-Nov-2017](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Call-28-Nov-2017)
 * [Call-24-Oct-2017](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Call-24-Oct-2017)
 * [Call-10-Oct-2017](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Call-10-Oct-2017)
 * [Call-12-Sep-2017](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Call-12-Sep-2017)

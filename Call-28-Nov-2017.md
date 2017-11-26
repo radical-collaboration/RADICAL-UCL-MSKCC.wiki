@@ -10,3 +10,7 @@ Discussion Items:
 * Tickets for physical system requirements and MMPBSA analysis:
 * [Issue 13](https://github.com/radical-collaboration/RADICAL-UCL/issues/13)
 * [Issue 12](https://github.com/radical-collaboration/RADICAL-UCL/issues/12)
+
+* Data
+* Performance of null workload (weak scaling) 
+* Performance of ESMACS workload (strong scaling) 

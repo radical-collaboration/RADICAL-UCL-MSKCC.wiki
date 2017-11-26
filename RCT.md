@@ -13,8 +13,8 @@
 * `set the task.cores = multiple of 32`
 * `python <script>` 
 
-## Instructions for RCT Stack using EnTK-0.6 GPU stack: use only for non-MPI MD engine
-
+## Instructions for RCT Stack using EnTK-0.6 GPU stack: use only for non-MPI/GPU MD engine
+# For sample script using gpu stack refer to [ESMACS GPU protocol](https://github.com/radical-collaboration/GB-SC18/blob/master/scripts/esmacs/current/scripts/bac_runner_entk_gpuBranch.py)
 * `virtualenv $HOME/myenv`
 * `source $HOME/myenv/bin/activate`
 * `cd $HOME`

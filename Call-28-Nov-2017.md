@@ -1,4 +1,4 @@
-Discussion Items:
+## Discussion Items:
 
 * Tickets based on feedback for use-case requirements:
 * [Issue 25](https://github.com/radical-collaboration/GB-SC18/issues/25)
@@ -11,6 +11,6 @@ Discussion Items:
 * [Issue 13](https://github.com/radical-collaboration/RADICAL-UCL/issues/13)
 * [Issue 12](https://github.com/radical-collaboration/RADICAL-UCL/issues/12)
 
-Data
+## Data
 * Performance of null workload (weak scaling) 
 * Performance of ESMACS workload (strong scaling) 

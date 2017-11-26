@@ -1,15 +1,29 @@
-## Instructions for RCT Stack using EnTK-0.4.7 (Currently for CAFCW-2017 workshop) 
+## Instructions for RCT Stack using release candidate EnTK-0.6: use only for MPI MD engines  
 
 * `virtualenv $HOME/myenv`
 * `source $HOME/myenv/bin/activate`
 * `cd $HOME`
 
-* `pip install radical.utils==0.45 saga-python==0.45.1 radical.pilot==0.42`
-* `pip install radical.ensemblemd`
+* `git clone https://github.com/radical-cybertools/radical.utils; git checkout rc/v0.46.3`
+* `git clone https://github.com/radical-cybertools/saga-python; git checkout rc/v0.46.3`
+* `git clone https://github.com/radical-cybertools/radical.pilot; git checkout rc/v0.46.3`
+* `git clone https://github.com/vivek-bala/radical.entk.git; git checkout experiment/jdakka` 
 * `git clone https://github.com/radical-collaboration/GB-SC18.git`
 * `cd GB-SC18/scripts`
-* `python <script> <config files> <replicas> <cores>` 
+* `set the task.cores = multiple of 32`
+* `python <script>` 
 
-## Instructions for RCT Stack using EnTK-0.6 (Testing for HT-BAC Production) 
+## Instructions for RCT Stack using EnTK-0.6 GPU stack: use only for non-MPI MD engine
 
-http://radicalentk-06.readthedocs.io/en/arch-v0.6/index.html
+* `virtualenv $HOME/myenv`
+* `source $HOME/myenv/bin/activate`
+* `cd $HOME`
+
+* `git clone https://github.com/radical-cybertools/radical.utils; git checkout devel`
+* `git clone https://github.com/radical-cybertools/saga-python; git checkout feature/gpu`
+* `git clone https://github.com/radical-cybertools/radical.pilot; git checkout feature/gpu`
+* `git clone https://github.com/vivek-bala/radical.entk.git; git checkout feature/gpu` 
+* `git clone https://github.com/radical-collaboration/GB-SC18.git`
+* `cd GB-SC18/scripts`
+* `set the number of processes and number of threads accordingly`
+* `python <script>` 

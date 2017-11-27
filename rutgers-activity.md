@@ -10,6 +10,6 @@
 # Working on
 
 * Strong scaling of EnTK/TTC for [ESMACS]
-* Weak scaling of null workload [TIES]
+* Weak scaling of null workload [TIES](https://github.com/radical-experiments/htbac-experiments/blob/master/ties/null_workload_correct/null_workload_ties.pdf)
 * Weak scalability of NAMD workload [TIES]
 * Weak scalability using HTBAC framework running multiple instances of ESMACS

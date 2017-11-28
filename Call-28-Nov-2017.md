@@ -5,9 +5,7 @@
 
 1. **Our solution to frictionless usage of Radical: [_Bioradical_](https://github.com/kristofarkas/bioradical)**  
 A Python package on top of `radical.entk` implementing the generic workflow that we use in
-all our runs. Solves [Issue 24](https://github.com/radical-collaboration/GB-SC18/issues/24), [Issue 23](https://github.com/radical-collaboration/GB-SC18/issues/23).
-
-jdakka has done some earlier development of a similar framework concept called [htbac framework](https://github.com/jdakka/htbac). We can merge the development efforts and create one framework and incorporate the new development of TIES. 
+all our runs. Solves [Issue 24](https://github.com/radical-collaboration/GB-SC18/issues/24), [Issue 23](https://github.com/radical-collaboration/GB-SC18/issues/23). jdakka has done some earlier development of a similar framework concept called [htbac framework](https://github.com/jdakka/htbac). We can merge the development efforts and create one framework and incorporate the new development of TIES. 
 
 1. **Radical everywhere**
     * We want to use Radical not just on BW, but on all our local clusters (for quick testing purposes). 

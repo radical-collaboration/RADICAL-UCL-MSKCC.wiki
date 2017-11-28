@@ -12,7 +12,7 @@
 * [Issue 12](https://github.com/radical-collaboration/RADICAL-UCL/issues/12)
 
 * Admin actions:
-* Add Shunzhou () to RADICAL-UCL
+* Add Shunzhou (@shunzhou) to RADICAL-UCL
 
 ## Data
 * Performance of null workload TIES (weak scaling) 

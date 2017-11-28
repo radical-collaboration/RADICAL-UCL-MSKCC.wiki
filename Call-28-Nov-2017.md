@@ -12,5 +12,5 @@
 * [Issue 12](https://github.com/radical-collaboration/RADICAL-UCL/issues/12)
 
 ## Data
-* Performance of null workload (weak scaling) 
+* Performance of null workload TIES (weak scaling) 
 * Performance of ESMACS workload (strong scaling) 

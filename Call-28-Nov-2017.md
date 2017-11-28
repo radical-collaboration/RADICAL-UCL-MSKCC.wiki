@@ -7,7 +7,7 @@
 * [Issue 24](https://github.com/radical-collaboration/GB-SC18/issues/24)
 * [Issue 23](https://github.com/radical-collaboration/GB-SC18/issues/23)
 
-* Tickets for physical system requirements and MMPBSA analysis:
+* Physical system requirements and MMPBSA analysis
 * [Issue 13](https://github.com/radical-collaboration/RADICAL-UCL/issues/13)
 * [Issue 12](https://github.com/radical-collaboration/RADICAL-UCL/issues/12)
 

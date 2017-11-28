@@ -3,9 +3,9 @@
 
 # Working on
 
-ESMACS driver script - Kristoff
-ESMACS analysis on Bluewaters [#12](https://github.com/radical-collaboration/RADICAL-UCL/issues/12) - Shunzhou/Dave/Kristoff
-TIES driver script - Kristoff
+* ESMACS driver script - Kristoff
+* ESMACS analysis on Bluewaters [#12](https://github.com/radical-collaboration/RADICAL-UCL/issues/12) - Shunzhou/Dave/Kristoff
+* TIES driver script - Kristoff
 
 # Issues
 

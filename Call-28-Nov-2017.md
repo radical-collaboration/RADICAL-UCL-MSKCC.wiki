@@ -11,6 +11,9 @@
 * [Issue 13](https://github.com/radical-collaboration/RADICAL-UCL/issues/13)
 * [Issue 12](https://github.com/radical-collaboration/RADICAL-UCL/issues/12)
 
+* Admin actions:
+* Add Shunzhou () to RADICAL-UCL
+
 ## Data
 * Performance of null workload TIES (weak scaling) 
 * Performance of ESMACS workload (strong scaling) 

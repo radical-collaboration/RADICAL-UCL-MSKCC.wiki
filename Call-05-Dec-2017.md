@@ -1,6 +1,6 @@
 ## Discussion items:
 
-1. **ISC Paper**
+1. **[ISC Paper](https://github.com/radical-collaboration/isc-htbac-paper)**
     * BRD4 test system uploaded; see [here](https://github.com/radical-collaboration/RADICAL-UCL/issues/13).
 
 --> there appears to be a discrepancy in the files between this location and [bioradical](https://github.com/kristofarkas/bioradical/tree/master/example/testsystem/radical-isc) 

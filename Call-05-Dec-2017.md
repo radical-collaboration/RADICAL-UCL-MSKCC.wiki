@@ -21,6 +21,7 @@ ESMACS weak/strong scaling: Designated repo/branch : git@github.com:jdakka/radic
 
 Data for running 2 ESMACS [instances](https://github.com/jdakka/radical.htbac/blob/master/experiments_temp/2_esmacs_instances_2j698_data_55000_steps.pdf)
 
+
 1. **Analysis scripts**
     * Further requirements needed for analysis of both ESMACS/TIES [ticket](https://github.com/radical-collaboration/RADICAL-UCL/issues/12).
 
@@ -28,5 +29,4 @@ Data for running 2 ESMACS [instances](https://github.com/jdakka/radical.htbac/bl
 1. **Next level of ensembles**
     * **TIES ligand-complex**. Set lower core count for ligand only (required 2 max) Do we have to think about core count being a multiple of something?
     * **Different lambda-spacing schemes**
-    * **Different engines:** let's say ESMACS with OpenMM and NAMD for the same system?
-    * Number of pipelines can go up quickly, is there a *limit*?
+    * Number of pipelines can go up quickly, is there a *limit*? --> previous successful runs using NCSA-BW-APRUN with > 256 pipelines. Let's see how far we can push this *limit

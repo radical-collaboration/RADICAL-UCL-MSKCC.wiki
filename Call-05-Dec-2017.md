@@ -17,7 +17,10 @@
 
 1. [Experiments](https://docs.google.com/spreadsheets/d/1Mx5YQ3QKwJ4bie6biCYtACYdoEKWQKryES3QBF4-OLQ/edit?usp=sharing)  will be completed by @jdakka and @kristofarkas
 
-ESMACS weak/strong scaling: Designated repo/branch : git@github.com:jdakka/radical.htbac.git branch: isc_esmacs
+ESMACS weak/strong scaling: Designated repo/branch : git@github.com:jdakka/radical.htbac.git branch: isc_esmacs. 
+
+
+TIES designated branch: [isc_ties](https://github.com/jdakka/radical.htbac/tree/isc_ties).
 
 Data for running 2 ESMACS [instances](https://github.com/jdakka/radical.htbac/blob/master/experiments_temp/2_esmacs_instances_2j698_data_55000_steps.pdf)
 

@@ -7,7 +7,7 @@
 
 --> @jdakka has renamed constraint files to the NAMD input requirement (cons.pdb to f4.pdb) Hope that's ok :)
 
-1. For the ISC paper we will use [radical.htbac framework](https://github.com/jdakka/htbac). Development efforts include merging of  [bioradical](https://github.com/kristofarkas/bioradical) and radical.htbac
+1. For the ISC paper we will use [radical.htbac framework](https://github.com/jdakka/htbac). Development efforts included merging of  [bioradical](https://github.com/kristofarkas/bioradical) and radical.htbac. 
 
 1. **Rabbitmq instances for experiments**
     

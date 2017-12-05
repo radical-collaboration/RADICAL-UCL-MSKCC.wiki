@@ -1,0 +1,33 @@
+## Discussion items:
+
+1. **ISC Paper**
+    * BRD4 test system uploaded; see [here](https://github.com/radical-collaboration/RADICAL-UCL/issues/13).
+--> there appears to be a discrepancy in the files between this location and [bioradical](https://github.com/kristofarkas/bioradical/tree/master/example/testsystem/radical-isc) 
+
+--> JD has renamed constraint files to the NAMD input requirement (cons.pdb to f4.pdb)
+
+1. For the ISC paper we will use [htbac framework](https://github.com/jdakka/htbac). Development efforts incorporate some functionality from [bioradical](https://github.com/kristofarkas/bioradical)
+
+1. **Rabbitmq instances for experiments**
+    
+    * Can we have the RabbitMQ server running on a different machine to local? If we want others to use
+      this in the lab, setting up this server and running it is troublesome. The MongoDB is already shared.
+
+
+1. Experiments will be completed by @jdakka and @kristofarkas
+
+Data for running 2 ESMACS [instances](https://github.com/jdakka/radical.htbac/blob/master/experiments_temp/2_esmacs_instances_2j698_data_55000_steps.pdf)
+
+1. **Analysis scripts**
+    * Further requirements needed for analysis of both ESMACS/TIES [ticket](https://github.com/radical-collaboration/RADICAL-UCL/issues/12).
+
+
+1. **Next level of ensembles**
+    * **TIES ligand-complex**. Set lower core count for ligand only (required 2 max) Do we have to think about core count being a multiple of something?
+    * **Different lambda-spacing schemes**
+    * **Different engines:** let's say ESMACS with OpenMM and NAMD for the same system?
+    * Number of pipelines can go up quickly, is there a *limit*?
+
+## Tickets based on feedback for use-case requirements:
+* [Issue 25](https://github.com/radical-collaboration/GB-SC18/issues/25)
+* [Issue 16](https://github.com/radical-collaboration/GB-SC18/issues/16)

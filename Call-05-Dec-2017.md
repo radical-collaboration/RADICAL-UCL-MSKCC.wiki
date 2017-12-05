@@ -5,7 +5,7 @@
 
 --> there appears to be a discrepancy in the files between this location and [bioradical](https://github.com/kristofarkas/bioradical/tree/master/example/testsystem/radical-isc) 
 
---> JD has renamed constraint files to the NAMD input requirement (cons.pdb to f4.pdb)
+--> @jdakka has renamed constraint files to the NAMD input requirement (cons.pdb to f4.pdb) Hope that's ok :)
 
 1. For the ISC paper we will use [radical.htbac framework](https://github.com/jdakka/htbac). Development efforts include merging of  [bioradical](https://github.com/kristofarkas/bioradical) and radical.htbac
 

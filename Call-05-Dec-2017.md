@@ -11,11 +11,13 @@
 
 1. **Rabbitmq instances for experiments**
     
+    * Should we generate all rabbitmq instances needed for experiments on RADICAL-VM or have local setups? 
     * Can we have the RabbitMQ server running on a different machine to local? If we want others to use
       this in the lab, setting up this server and running it is troublesome. The MongoDB is already shared.
 
+1. [Experiments](https://docs.google.com/spreadsheets/d/1Mx5YQ3QKwJ4bie6biCYtACYdoEKWQKryES3QBF4-OLQ/edit?usp=sharing)  will be completed by @jdakka and @kristofarkas
 
-1. Experiments will be completed by @jdakka and @kristofarkas
+ESMACS weak/strong scaling: Designated repo/branch : git@github.com:jdakka/radical.htbac.git branch: isc_esmacs
 
 Data for running 2 ESMACS [instances](https://github.com/jdakka/radical.htbac/blob/master/experiments_temp/2_esmacs_instances_2j698_data_55000_steps.pdf)
 
@@ -28,7 +30,3 @@ Data for running 2 ESMACS [instances](https://github.com/jdakka/radical.htbac/bl
     * **Different lambda-spacing schemes**
     * **Different engines:** let's say ESMACS with OpenMM and NAMD for the same system?
     * Number of pipelines can go up quickly, is there a *limit*?
-
-## Tickets based on feedback for use-case requirements:
-* [Issue 25](https://github.com/radical-collaboration/GB-SC18/issues/25)
-* [Issue 16](https://github.com/radical-collaboration/GB-SC18/issues/16)

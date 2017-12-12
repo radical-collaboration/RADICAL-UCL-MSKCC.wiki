@@ -3,7 +3,7 @@
 1. [ISC paper](https://github.com/radical-collaboration/isc-htbac-paper) status update.
 2. Experiment updates. See list of finished ones [here](https://docs.google.com/spreadsheets/d/1Mx5YQ3QKwJ4bie6biCYtACYdoEKWQKryES3QBF4-OLQ/).
     - Profiling data of experiments can be found on *both* remote and local? Some of the pilots fail to
-    get close the job, nonetheless they are finished. Can we recover profiling info from remote?
+    get the job closed, nonetheless they are finished. Can we recover profiling info from remote?
     - Do we need to know that the different `*.prof` files mean?
     - Most of the jobs failures are due to BW shell timeout. Solution: resubmit.
     - Upcoming experiments

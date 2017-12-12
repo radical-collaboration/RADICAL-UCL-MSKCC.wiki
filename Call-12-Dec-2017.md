@@ -1,6 +1,6 @@
 # Agenda
 
-1. [ISC paper](https://github.com/radical-collaboration/isc-htbac-paper) status update.
+1. [ISC paper](https://github.com/radical-collaboration/isc-htbac-paper) status update. Deadline **fixed** to 29 December.
 2. Experiment updates. See list of finished ones [here](https://docs.google.com/spreadsheets/d/1Mx5YQ3QKwJ4bie6biCYtACYdoEKWQKryES3QBF4-OLQ/).
     - Profiling data of experiments can be found on *both* remote and local? Some of the pilots fail to
     get the job closed, nonetheless they are finished. Can we recover profiling info from remote?

@@ -8,5 +8,5 @@
     - Most of the jobs failures are due to BW shell timeout. Solution: resubmit.
     - Runs *have* to be executed in separated folder for logging data to be separate?
     - Upcoming experiments
-3. Multiple users on 1 RabbitMQ port? Can that cause problems?
+3. Multiple users on 1 RabbitMQ port? Can that cause problems? If yes, can we have enough so that each of us can queue up 4+ jobs at least.
 4. Certificate/gsissh [problems](https://github.com/jdakka/radical.htbac/issues/1). Certificate needs to be renewed if job doesn't get enqueued in reasonable time (1 min) by first deleting everything from `/tmp/` then `myproxy-logon`. 

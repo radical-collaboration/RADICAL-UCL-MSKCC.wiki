@@ -11,4 +11,4 @@ Papers:
 
 Resources:
 * [HTBAC-EnTK Scripts](https://github.com/radical-collaboration/GB-SC18/tree/master/scripts)
-* [HTBAC Framework](https://github.com/radical-cybertools/htbac
+* [HTBAC Framework](https://github.com/radical-cybertools/htbac)

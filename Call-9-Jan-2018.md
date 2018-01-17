@@ -10,4 +10,5 @@
    - Get NAMD working on Titan
    - ESMACS protocols working on Titan 
    - INSPIRE team to meet on 19-Jan to devise milestones
+   - @jdakka to add Chodera Lab to biweekly Tuesday calls
 5. @jdakka and @vivek-bala to meet regarding nonfunctional EoP 

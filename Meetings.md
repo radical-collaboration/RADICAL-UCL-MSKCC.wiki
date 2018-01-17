@@ -9,7 +9,7 @@ Time and location:
 * http://bit.ly/radical-collab
 
 ## Minutes and agendas
-
+* [Call-9-Jan-2018](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Call-9-Jan-2018)
 * [Call-12-Dec-2017](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Call-12-Dec-2017)
 * [Call-05-Dec-2017](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Call-05-Dec-2017)
 * [Call-28-Nov-2017](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Call-28-Nov-2017)

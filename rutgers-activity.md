@@ -10,8 +10,6 @@
 
 # Working on
 
-* Development of [radical.htbac](https://github.com/jdakka/radical.htbac/blob/master/README.md) Code Review Due Fri (12/01)
-* Strong scaling of EnTK/TTC for [ESMACS] --> ticket open JD to respond 
-* Weak scaling of null workload [TIES](https://github.com/radical-experiments/htbac-experiments/blob/master/ties/null_workload_correct/null_workload_ties.pdf) 
-* Weak scalability of NAMD workload with new physical systems [ESMACS/TIES](https://github.com/radical-collaboration/RADICAL-UCL/issues/13) --> Kristof is testing with actual workload (real systems) JD to do performance 
-* Weak scalability using HTBAC framework running multiple instances of ESMACS --> before or after code review? 
+* Ensuring adaptivity is working, running additional tests, [ticket](https://github.com/vivek-bala/radical.entk/issues/40#issuecomment-354325486)
+* Strong scaling 
+* Discussion with Vivek on non-functionality of EoP

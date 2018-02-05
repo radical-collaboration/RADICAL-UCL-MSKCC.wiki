@@ -26,7 +26,7 @@
 * `git clone https://github.com/radical-collaboration/GB-SC18.git`
 * `cd GB-SC18/scripts`
 * `set the number of processes and number of threads accordingly`
-* `see below before running: python <script>` 
+* `see below before running on Blue Waters/Titan: python <script>` 
 
 ## Before running set the following variables:
 ```
@@ -37,5 +37,5 @@ export RADICAL_ENMD_PROFILE=True
 export RADICAL_ENMD_PROFILING=1
 export RP_ENABLE_OLD_DEFINES=True
 export PATH=/usr/sbin:$PATH
-myproxy-logon -l <user> -s tfca.ncsa.illinois.edu
+myproxy-logon -l <user> -s tfca.ncsa.illinois.edu # Blue Waters proxy only
 ```

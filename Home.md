@@ -3,12 +3,13 @@ Welcome to RADICAL-UCL wiki.
 Instructions for installing [RCT Stack](https://github.com/radical-collaboration/RADICAL-UCL/wiki/RCT)
 
 Activities:
-* [[UCL|UCL Activity]]
-* [[Rutgers|Rutgers Activity]]
+* [[UCL-CCS|UCL Activity]]
+* [[Rutgers-RADICAL|Rutgers Activity]]
+* [[MSKCC-Chodera|MSKCC Activity]]
 
 Papers:
-* Current submission: ISC **(December 30)** [Docs](https://docs.google.com/document/d/1_0k7I2H3aTxdaR-KZmTW6QAocpV4X6cUt0R6SBd8E3w/edit)
+* Current submission: SC18 **(Mar 28)** 
 
 Resources:
-* [HTBAC Framework](https://github.com/radical-cybertools/htbac)
+* [HTBAC Framework](https://github.com/radical-cybertools/htbac) # includes ESMACS, TIES, YANK workflow generator
 * [HTBAC-EnTK Scripts](https://github.com/radical-collaboration/GB-SC18/tree/master/scripts)

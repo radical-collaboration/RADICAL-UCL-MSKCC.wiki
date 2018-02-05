@@ -11,5 +11,5 @@ Papers:
 * Current submission: SC18 **(Mar 28)** 
 
 Resources:
-* [HTBAC Framework](https://github.com/radical-cybertools/htbac) # includes ESMACS, TIES, YANK workflow generator
+* [HTBAC Framework](https://github.com/radical-cybertools/htbac) includes ESMACS, TIES, YANK workflow generator
 * [HTBAC-EnTK Scripts](https://github.com/radical-collaboration/GB-SC18/tree/master/scripts)

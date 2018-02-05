@@ -4,13 +4,13 @@
 * `source $HOME/myenv/bin/activate`
 * `cd $HOME`
 
-* `git clone https://github.com/radical-cybertools/radical.utils; git checkout rc/v0.46.3`
-* `git clone https://github.com/radical-cybertools/saga-python; git checkout rc/v0.46.3`
-* `git clone https://github.com/radical-cybertools/radical.pilot; git checkout rc/v0.46.3`
-* `git clone https://github.com/vivek-bala/radical.entk.git; git checkout experiment/jdakka` 
+* `git clone https://github.com/radical-cybertools/radical.utils; git checkout master`
+* `git clone https://github.com/radical-cybertools/saga-python; git checkout master`
+* `git clone https://github.com/radical-cybertools/radical.pilot; git checkout master`
+* `git clone https://github.com/radical-cybertools/radical.entk.git; git checkout devel` 
 * `git clone https://github.com/radical-collaboration/GB-SC18.git`
 * `cd GB-SC18/scripts`
-* `set the task.cores = multiple of 32`
+* `set the task.cores = multiple of 32` # Blue Waters specification (single MPI application per node using `aprun`) 
 * `see below before running python <script>` 
 
 ## Instructions for RCT Stack using EnTK-0.6 GPU stack: use only for non-MPI/GPU MD engine
@@ -22,13 +22,13 @@
 * `git clone https://github.com/radical-cybertools/radical.utils; git checkout devel`
 * `git clone https://github.com/radical-cybertools/saga-python; git checkout feature/gpu`
 * `git clone https://github.com/radical-cybertools/radical.pilot; git checkout feature/gpu`
-* `git clone https://github.com/vivek-bala/radical.entk.git; git checkout feature/gpu` 
+* `git clone https://github.com/radical-cybertools/radical.entk.git; git checkout feature/gpu` 
 * `git clone https://github.com/radical-collaboration/GB-SC18.git`
 * `cd GB-SC18/scripts`
 * `set the number of processes and number of threads accordingly`
 * `see below before running on Blue Waters/Titan: python <script>` 
 
-## Before running set the following variables:
+## Before running set the following env variables:
 ```
 export RADICAL_PILOT_DBURL= URL
 export SAGA_PTY_SSH_TIMEOUT=2000

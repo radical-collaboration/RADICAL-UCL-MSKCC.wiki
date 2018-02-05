@@ -1,4 +1,4 @@
-Welcome to RADICAL-UCL wiki. 
+Welcome to RADICAL-UCL-MSKCC wiki. 
 
 Instructions for installing [RCT Stack](https://github.com/radical-collaboration/RADICAL-UCL/wiki/RCT)
 

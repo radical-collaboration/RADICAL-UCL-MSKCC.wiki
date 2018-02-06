@@ -1,4 +1,4 @@
-## Instructions for RCT Stack using release candidate EnTK-0.6: use only for MPI MD engines  
+## Instructions for RCT Stack using release candidate EnTK-0.6 (On Blue Waters: use only for MPI MD engines)
 
 * `virtualenv $HOME/myenv`
 * `source $HOME/myenv/bin/activate`
@@ -13,7 +13,7 @@
 * `set the task.cores = multiple of 32` # Blue Waters specification (single MPI application per node using `aprun`) 
 * `see below before running python <script>` 
 
-## Instructions for RCT Stack using EnTK-0.6 GPU stack: use only for non-MPI/GPU MD engine
+## Instructions for RCT Stack using EnTK-0.6 GPU stack (On Blue Waters: use only for non-MPI/GPU MD engine)
 ### For sample script using gpu stack refer to [ESMACS GPU protocol](https://github.com/radical-collaboration/GB-SC18/blob/master/scripts/esmacs/current/scripts/bac_runner_entk_gpuBranch.py)
 * `virtualenv $HOME/myenv`
 * `source $HOME/myenv/bin/activate`

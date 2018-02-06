@@ -6,7 +6,7 @@
 * ssh titan 
 * cd `/lustre/atlas/scratch/<userID>/chm126`
 * `virtualenv venv`
-* `source myenv/bin/activate`
+* `source venv/bin/activate`
 
 ### Running ESMACS protocol using the RP-GPU stack
 

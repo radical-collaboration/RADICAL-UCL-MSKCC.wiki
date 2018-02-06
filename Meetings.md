@@ -3,6 +3,7 @@ Project's partners meet every other week on teleconference call.
 Participants:
 * UCL 
 * Rutgers
+* MSKCC
 
 Time and location:
 * Biweekly: Tuesday 10:00 am--11pm E 3:00-4 p.m. UK 

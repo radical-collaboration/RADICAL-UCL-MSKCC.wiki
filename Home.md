@@ -1,7 +1,7 @@
 Welcome to RADICAL-UCL-MSKCC wiki. 
 
-Instructions for installing [RCT Stack](https://github.com/radical-collaboration/RADICAL-UCL/wiki/RCT)
-Running jobs on [Titan](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Titan)
+* Instructions for installing [RCT Stack](https://github.com/radical-collaboration/RADICAL-UCL/wiki/RCT)
+* Running jobs on [Titan](https://github.com/radical-collaboration/RADICAL-UCL/wiki/Titan)
 
 Activities:
 * [[UCL-CCS|UCL Activity]]

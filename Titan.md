@@ -10,10 +10,10 @@
 
 ### Running ESMACS protocol using the RP-GPU stack
 
-* `git clone https://github.com/radical-cybertools/radical.utils; git checkout devel`
-* `git clone https://github.com/radical-cybertools/saga-python; git checkout feature/gpu`
-* `git clone https://github.com/radical-cybertools/radical.pilot; git checkout feature/gpu`
-* `git clone https://github.com/radical-cybertools/radical.entk.git; git checkout feature/gpu` 
+* `git clone https://github.com/radical-cybertools/radical.utils; git checkout devel` or `master`
+* `git clone https://github.com/radical-cybertools/saga-python; git checkout feature/gpu` or `master`
+* `git clone https://github.com/radical-cybertools/radical.pilot; git checkout feature/gpu` or `master`
+* `git clone https://github.com/radical-cybertools/radical.entk.git; git checkout feature/gpu`  or `devel`
 * `git clone https://github.com/radical-cybertools/htbac`
 * `cd experiments_inspire`
 * `set the number of processes and number of threads accordingly if using GPU stack for core pinning` 

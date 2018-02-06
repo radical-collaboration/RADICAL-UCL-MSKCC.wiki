@@ -7,11 +7,12 @@
 
 1. Get NAMD working on Titan (updates from @dww100, @kristofarkas, @jdakka) 
 2. ESMACS protocols working on Titan (updates from @jdakka) 
+3. Preliminary instructions for running ESMACS/TIES on Titan with [RP GPU stack](https://github.com/radical-collaboration/RADICAL-UCL-MSKCC/wiki/Titan)
 
 ## Chodera
 
 1. YANK workflow integration with EnTK: 
-   - (@andrrizzi, @jdakka) YANK null workload with EnTK (In progress)
+   - (@andrrizzi, @jdakka) YANK null workload with EnTK [In progress](https://github.com/radical-cybertools/htbac/blob/master/src/radical/htbac/yank.py) 
 
 ## INSPIRE Updates
 

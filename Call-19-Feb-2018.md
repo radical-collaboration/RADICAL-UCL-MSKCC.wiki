@@ -3,13 +3,14 @@
 ## RADICAL 
 
 1. ESMACS/TIES protocols working on Titan (updates from @jdakka) 
-   * `feature/FIFO` RP stack/tested on Blue Waters [ticket](https://github.com/radical-cybertools/radical.pilot/pull/1537)
+   * `feature/FIFO` RP stack tested on Blue Waters; see [ticket](https://github.com/radical-cybertools/radical.pilot/pull/1537)
 
 ## UCL
 
 1. ESMACS protocol working on Titan using NAMD (updates from @dww100, @kristofarkas, @jdakka) 
    * Hybrid CPU-GPU execution of multiple ESMACS protocol instances
-   * Mutations of interest (@kristofarkas/@dww) 
+   * Mutations of interest (@kristofarkas, @dww)
+   * Ambertools 17 compilation problems. Needed for MMPBSA analysis. Currently running without.
 
 ## Chodera
 

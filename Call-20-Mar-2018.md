@@ -6,7 +6,7 @@
 
 2. Requirements in use-case ticket [5](https://github.com/radical-cybertools/htbac/issues/5#issuecomment-374591760) discussion @dww100 @mturilli @jdakka @kristofarkas
 
-4. Discussion of SC18  
+3. Discussion of SC18  
 
 ## UCL
 

@@ -9,7 +9,7 @@ Activities:
 * [[MSKCC-Chodera|MSKCC Activity]]
 
 Papers:
-* Current submission: SC18 **(Mar 28)** 
+* Current submission: e-science **(Jun 1)** 
 
 Resources:
 * [HTBAC Framework](https://github.com/radical-cybertools/htbac) includes ESMACS, TIES, YANK workflow generator

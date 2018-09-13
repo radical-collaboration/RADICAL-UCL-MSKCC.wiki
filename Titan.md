@@ -15,7 +15,6 @@
 * `git clone https://github.com/radical-cybertools/radical.pilot; git checkout feature/gpu` or `master`
 * `git clone https://github.com/radical-cybertools/radical.entk.git; git checkout feature/gpu`  or `devel`
 * `git clone https://github.com/radical-cybertools/htbac`
-* `cd experiments_inspire`
 * `set the number of processes and number of threads accordingly if using GPU stack for core pinning` 
 (see comment below on how to set accordingly) 
 * `see environment variables before running on Titan: python <script>` 
